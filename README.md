@@ -13,3 +13,7 @@ This project was built for practice with Flutter layouts, `ListView.builder`, an
 ## Screenshot
 ![img.png](img.png)
 
+
+## Live Demo
+[GmailAppUI on GitHub Pages](https://shayaandanishansari.github.io/GmailAppDemoUI/)
+
